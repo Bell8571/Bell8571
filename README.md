@@ -10,10 +10,3 @@ Solo developer at Bell Corporate Labs. I build local-first tools for entrepreneu
 - **[ProPhoto Watermarker and Resizer](https://github.com/Bell8571/bulk-watermark-and-resizer)** — bulk watermark and resize for photographers (v2.0.0).
 
 Based in Wisconsin.
-
-## Review
-
-Ready for you. Two pulls are waiting.
-
-- [Open the quality-pass pull request](https://github.com/Bell8571/smartware-core/pull/1) (Friday, Dec 4, 2026, 6:18 PM Chicago).
-- [Open the follow-up test pull request](https://github.com/Bell8571/smartware-core/pull/2) (Friday, Dec 4, 2026, 6:24 PM Chicago).
